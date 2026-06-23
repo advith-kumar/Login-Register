@@ -1,0 +1,8 @@
+# Agent & IDE Configurations
+.agent/
+.agents/
+.gemini/
+
+# OS metadata
+.DS_Store
+Thumbs.db
